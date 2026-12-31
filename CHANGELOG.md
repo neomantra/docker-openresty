@@ -1,6 +1,11 @@
 `docker-openresty` Changelog
 ============================
 
+## 1.31.11.1-0 (2026-12-31)
+
+ * Upgrade OpenResty to `1.31.11.1` (nginx core `1.31.11`; fixes CVE-2026-132779, CVE-2026-137663, CVE-2026-141128, CVE-2026-141132, CVE-2026-141133, CVE-2026-141135, and CVE-2026-141138)
+ * `windows` remains at `1.31.1.1` until the upstream `win64` zip is published
+
 ## 1.31.9.1-2 (2026-12-06)
 
  * Fix `resolute` build by replacing removed `libncurses5-dev` with `libncurses-dev` (#317)
